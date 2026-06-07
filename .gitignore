@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit and secrets
+.streamlit/secrets.toml
+.env
+gemini_api_key.env
+
+# Local runtime data
+users.db
+audio.wav
+*.wav
+
+# Large training/source datasets not needed at runtime
+fer2013.csv
+.ipynb_checkpoints/
+
+# Editor/system files
+.vscode/
+.DS_Store
+Thumbs.db

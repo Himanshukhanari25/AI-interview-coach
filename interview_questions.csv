@@ -1,0 +1,205 @@
+type,question
+HR,Tell me about yourself
+HR,Why should we hire you?
+HR,What are your strengths?
+HR,What are your weaknesses?
+HR,Where do you see yourself in 5 years?
+HR,Why do you want to work here?
+HR,Describe a challenging situation you faced
+HR,How do you handle pressure?
+HR,What motivates you?
+HR,Are you a team player?
+HR,Describe your leadership experience
+HR,Why did you choose this career?
+HR,What are your career goals?
+HR,How do you handle criticism?
+HR,What makes you unique?
+HR,Describe your ideal job
+HR,What do you know about our company?
+HR,Why should we not hire you?
+HR,How do you manage time?
+HR,What is your biggest achievement?
+HR,Describe a failure and what you learned
+HR,How do you resolve conflicts?
+HR,What are your hobbies?
+HR,How do you prioritize work?
+HR,Are you willing to relocate?
+HR,How do you handle deadlines?
+HR,Describe a time you worked in a team
+HR,What are your salary expectations?
+HR,How do you stay updated?
+HR,What inspires you?
+HR,Describe your work ethic
+HR,How do you deal with stress?
+HR,What is success for you?
+HR,Do you prefer working alone or in a team?
+HR,Describe a difficult decision you made
+HR,What are your leadership qualities?
+HR,How do you improve yourself?
+HR,What is your dream company?
+HR,How do you handle failure?
+HR,Describe a time you showed initiative
+HR,What are your short-term goals?
+HR,What are your long-term goals?
+HR,How do you handle multitasking?
+HR,Describe your communication skills
+HR,What values are important to you?
+HR,How do you handle disagreements?
+HR,Why did you leave your last job?
+HR,What do you expect from this role?
+HR,How do you adapt to change?
+HR,What makes you a good fit?
+HR,Describe your personality
+HR,How do you deal with difficult people?
+HR,What is your biggest strength?
+HR,What is your biggest weakness?
+HR,How do you handle responsibility?
+HR,What are your expectations from manager?
+HR,Describe your problem-solving skills
+HR,How do you handle rejection?
+HR,What motivates you at work?
+HR,How do you build relationships?
+HR,Describe a time you led a project
+HR,What are your interests?
+HR,How do you learn new skills?
+HR,What is teamwork to you?
+HR,Describe your decision-making style
+HR,How do you handle conflict in team?
+HR,What is your biggest challenge?
+HR,What is your biggest fear?
+HR,Describe your work environment preference
+HR,How do you stay organized?
+HR,What does leadership mean to you?
+HR,How do you deal with ambiguity?
+HR,Describe a time you helped someone
+HR,What are your key achievements?
+HR,What do you value most in a job?
+HR,How do you handle competition?
+HR,What is your management style?
+HR,How do you manage stress?
+HR,What do you do in free time?
+HR,How do you maintain work-life balance?
+HR,Describe your adaptability
+HR,What is your communication style
+HR,How do you approach challenges?
+HR,What is your biggest accomplishment?
+HR,How do you build trust?
+HR,Describe a time you failed
+HR,What drives you?
+HR,How do you handle deadlines pressure?
+HR,What makes you productive?
+HR,Describe your negotiation skills
+HR,What is your biggest learning?
+HR,How do you stay motivated?
+HR,What is your ideal team?
+HR,Describe your leadership style
+HR,How do you handle feedback?
+HR,What are your career aspirations?
+HR,How do you handle stress at work?
+HR,What is your biggest professional strength?
+
+Technical,What is machine learning?
+Technical,Explain supervised learning
+Technical,Explain unsupervised learning
+Technical,What is deep learning?
+Technical,Explain CNN
+Technical,Explain RNN
+Technical,What is overfitting?
+Technical,What is underfitting?
+Technical,What is bias-variance tradeoff?
+Technical,What is feature engineering?
+Technical,Explain cross-validation
+Technical,What is a decision tree?
+Technical,What is random forest?
+Technical,Explain SVM
+Technical,What is KNN?
+Technical,What is logistic regression?
+Technical,What is linear regression?
+Technical,What is clustering?
+Technical,Explain k-means algorithm
+Technical,What is PCA?
+Technical,What is gradient descent?
+Technical,What is loss function?
+Technical,Explain backpropagation
+Technical,What is activation function?
+Technical,What is ReLU?
+Technical,What is sigmoid function?
+Technical,What is softmax?
+Technical,What is hyperparameter tuning?
+Technical,What is regularization?
+Technical,Explain L1 and L2 regularization
+Technical,What is dropout?
+Technical,What is batch normalization?
+Technical,What is dataset?
+Technical,What is training data?
+Technical,What is test data?
+Technical,What is validation set?
+Technical,What is confusion matrix?
+Technical,What is accuracy?
+Technical,What is precision?
+Technical,What is recall?
+Technical,What is F1 score?
+Technical,Explain ROC curve
+Technical,What is AUC?
+Technical,What is NLP?
+Technical,Explain tokenization
+Technical,What is stemming?
+Technical,What is lemmatization?
+Technical,What is TF-IDF?
+Technical,What is word embedding?
+Technical,What is Word2Vec?
+Technical,What is BERT?
+Technical,What is transformer model?
+Technical,What is attention mechanism?
+Technical,Explain YOLO algorithm
+Technical,What is object detection?
+Technical,What is image classification?
+Technical,What is transfer learning?
+Technical,What is data preprocessing?
+Technical,What is normalization?
+Technical,What is standardization?
+Technical,What is outlier?
+Technical,What is missing data?
+Technical,How to handle missing values?
+Technical,What is feature selection?
+Technical,What is ensemble learning?
+Technical,What is boosting?
+Technical,What is bagging?
+Technical,What is AdaBoost?
+Technical,What is XGBoost?
+Technical,What is LightGBM?
+Technical,What is CatBoost?
+Technical,Explain neural network
+Technical,What is epoch?
+Technical,What is batch size?
+Technical,What is learning rate?
+Technical,What is optimizer?
+Technical,Explain Adam optimizer
+Technical,What is gradient vanishing problem?
+Technical,What is exploding gradient?
+Technical,What is convolution?
+Technical,What is pooling?
+Technical,What is padding?
+Technical,What is stride?
+Technical,What is GAN?
+Technical,Explain reinforcement learning
+Technical,What is reward function?
+Technical,What is Q-learning?
+Technical,What is Markov decision process?
+Technical,What is time series?
+Technical,What is ARIMA?
+Technical,What is LSTM?
+Technical,What is anomaly detection?
+Technical,What is recommendation system?
+Technical,What is collaborative filtering?
+Technical,What is content-based filtering?
+Technical,What is big data?
+Technical,What is Hadoop?
+Technical,What is Spark?
+Technical,What is cloud computing?
+Technical,What is API?
+Technical,What is REST API?
+Technical,What is JSON?
+Technical,What is Git?
+Technical,What is Docker?
+Technical,What is Kubernetes?

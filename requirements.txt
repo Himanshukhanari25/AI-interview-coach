@@ -1,0 +1,14 @@
+streamlit>=1.28.0
+streamlit-webrtc>=0.47.0
+av>=10.0.0
+speechrecognition>=3.10.0
+tensorflow>=2.13.0
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+plotly>=5.15.0
+pandas>=2.0.0
+openai-whisper>=20230314
+google-generativeai>=0.3.0
+python-dotenv>=1.0.0
+scipy>=1.10.0
+sounddevice>=0.4.6
