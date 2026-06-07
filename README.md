@@ -25,12 +25,19 @@ Visualization: Matplotlib, Plotly
 System Workflow
 
 User logs into the platform.
+
 AI generates interview questions based on selected domain/role.
+
 User answers questions via voice or text.
+
 Whisper converts speech to text.
+
 NLP models evaluate answer quality and relevance.
+
 Facial emotion detection analyzes confidence and engagement.
+
 Performance metrics are generated and displayed on the dashboard.
+
 Users receive feedback and recommendations for improvement.
 
 Installation
@@ -69,6 +76,7 @@ AI-Interview-Coach/
 ├── emotion_detection/
 ├── nlp_evaluation/
 └── reports/
+
 Future Enhancements
 
 Multi-language interview support
@@ -79,6 +87,7 @@ Cloud deployment and scalability
 Integration with job portals
 
 Key Outcomes
+
 Improves interview confidence and communication skills
 Provides objective AI-based performance evaluation
 Helps candidates identify strengths and weaknesses
